@@ -61,10 +61,10 @@
                     rel="noopener noreferrer"
                     target="_blank"
                     class="btn btn-secondary btn-circle btn-hint social-item"
-                    aria-label="Go to GitHub"
-                    use:tooltip={{ text: "Go to GitHub", position: "top" }}
+                    aria-label="Git Repository"
+                    use:tooltip={{ text: "Git Repository", position: "top" }}
                 >
-                    <i class="ri-github-line" />
+                    <i class="ri-git-pull-request-line" />
                 </a>
             </div>
         </div>

@@ -40,9 +40,9 @@
         import (
             "log"
 
-            "github.com/pocketbase/pocketbase"
-            "github.com/pocketbase/pocketbase/plugins/migratecmd"
-            "github.com/pocketbase/pocketbase/tools/osutils"
+            "ganigeorgiev.com/pocketbase/pocketbase"
+            "ganigeorgiev.com/pocketbase/pocketbase/plugins/migratecmd"
+            "ganigeorgiev.com/pocketbase/pocketbase/tools/osutils"
 
             // enable once you have at least one migration
             // _ "yourpackage/migrations"
@@ -85,8 +85,8 @@
         package migrations
 
         import (
-            "github.com/pocketbase/pocketbase/core"
-            m "github.com/pocketbase/pocketbase/migrations"
+            "ganigeorgiev.com/pocketbase/pocketbase/core"
+            m "ganigeorgiev.com/pocketbase/pocketbase/migrations"
         )
 
         func init() {
@@ -215,8 +215,8 @@
         package migrations
 
         import (
-            "github.com/pocketbase/pocketbase/core"
-            m "github.com/pocketbase/pocketbase/migrations"
+            "ganigeorgiev.com/pocketbase/pocketbase/core"
+            m "ganigeorgiev.com/pocketbase/pocketbase/migrations"
         )
 
         // set a default "pending" status to all empty status articles
@@ -237,8 +237,8 @@
         package migrations
 
         import (
-            "github.com/pocketbase/pocketbase/core"
-            m "github.com/pocketbase/pocketbase/migrations"
+            "ganigeorgiev.com/pocketbase/pocketbase/core"
+            m "ganigeorgiev.com/pocketbase/pocketbase/migrations"
         )
 
         func init() {
@@ -246,7 +246,7 @@
                 settings := app.Settings()
 
                 // for all available settings fields you could check
-                // https://github.com/pocketbase/pocketbase/blob/develop/core/settings_model.go#L121-L130
+                // https://ganigeorgiev.com/pocketbase/pocketbase/blob/develop/core/settings_model.go#L121-L130
                 settings.Meta.AppName = "test"
                 settings.Meta.AppURL = "https://example.com"
                 settings.Logs.MaxDays = 2
@@ -281,8 +281,8 @@
         package migrations
 
         import (
-            "github.com/pocketbase/pocketbase/core"
-            m "github.com/pocketbase/pocketbase/migrations"
+            "ganigeorgiev.com/pocketbase/pocketbase/core"
+            m "ganigeorgiev.com/pocketbase/pocketbase/migrations"
         )
 
         func init() {
@@ -327,10 +327,10 @@
         package migrations
 
         import (
-            "github.com/pocketbase/pocketbase/core"
-            "github.com/pocketbase/pocketbase/tools/types"
+            "ganigeorgiev.com/pocketbase/pocketbase/core"
+            "ganigeorgiev.com/pocketbase/pocketbase/tools/types"
 
-            m "github.com/pocketbase/pocketbase/migrations"
+            m "ganigeorgiev.com/pocketbase/pocketbase/migrations"
         )
 
         func init() {

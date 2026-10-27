@@ -32,9 +32,9 @@
             "log"
             "net/mail"
 
-            "github.com/pocketbase/pocketbase"
-            "github.com/pocketbase/pocketbase/core"
-            "github.com/pocketbase/pocketbase/tools/mailer"
+            "ganigeorgiev.com/pocketbase/pocketbase"
+            "ganigeorgiev.com/pocketbase/pocketbase/core"
+            "ganigeorgiev.com/pocketbase/pocketbase/tools/mailer"
         )
 
         func main() {
@@ -87,8 +87,8 @@
         import (
             "log"
 
-            "github.com/pocketbase/pocketbase"
-            "github.com/pocketbase/pocketbase/core"
+            "ganigeorgiev.com/pocketbase/pocketbase"
+            "ganigeorgiev.com/pocketbase/pocketbase/core"
         )
 
         func main() {

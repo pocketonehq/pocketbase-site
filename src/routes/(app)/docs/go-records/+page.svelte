@@ -241,7 +241,7 @@
     content={`
         import (
             "github.com/pocketbase/dbx"
-            "github.com/pocketbase/pocketbase/core"
+            "ganigeorgiev.com/pocketbase/pocketbase/core"
         )
 
         ...
@@ -271,8 +271,8 @@
     language="go"
     content={`
         import (
-            "github.com/pocketbase/pocketbase/core"
-            "github.com/pocketbase/pocketbase/tools/filesystem"
+            "ganigeorgiev.com/pocketbase/pocketbase/core"
+            "ganigeorgiev.com/pocketbase/pocketbase/tools/filesystem"
         )
 
         ...
@@ -315,7 +315,7 @@
     language="go"
     content={`
         import (
-            "github.com/pocketbase/pocketbase/core"
+            "ganigeorgiev.com/pocketbase/pocketbase/core"
         )
 
         ...
@@ -383,7 +383,7 @@
     language="go"
     content={`
         import (
-            "github.com/pocketbase/pocketbase/core"
+            "ganigeorgiev.com/pocketbase/pocketbase/core"
         )
 
         ...
@@ -432,7 +432,7 @@
     language="go"
     content={`
         import (
-            "github.com/pocketbase/pocketbase/core"
+            "ganigeorgiev.com/pocketbase/pocketbase/core"
         )
 
         ...
@@ -544,8 +544,8 @@
             "log"
             "net/http"
 
-            "github.com/pocketbase/pocketbase"
-            "github.com/pocketbase/pocketbase/core"
+            "ganigeorgiev.com/pocketbase/pocketbase"
+            "ganigeorgiev.com/pocketbase/pocketbase/core"
         )
 
         func main() {

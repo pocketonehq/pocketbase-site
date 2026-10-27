@@ -17,7 +17,7 @@
         import (
             "log"
 
-            "github.com/pocketbase/pocketbase"
+            "ganigeorgiev.com/pocketbase/pocketbase"
             "github.com/spf13/cobra"
         )
 

@@ -72,8 +72,8 @@ function goModelEvent(hookName, model) {
         import (
             "log"
 
-            "github.com/pocketbase/pocketbase"
-            "github.com/pocketbase/pocketbase/core"
+            "ganigeorgiev.com/pocketbase/pocketbase"
+            "ganigeorgiev.com/pocketbase/pocketbase/core"
         )
 
         func main() {
@@ -109,8 +109,8 @@ function goModelErrorEvent(hookName, model) {
         import (
             "log"
 
-            "github.com/pocketbase/pocketbase"
-            "github.com/pocketbase/pocketbase/core"
+            "ganigeorgiev.com/pocketbase/pocketbase"
+            "ganigeorgiev.com/pocketbase/pocketbase/core"
         )
 
         func main() {
@@ -652,8 +652,8 @@ export default [
                     import (
                         "log"
 
-                        "github.com/pocketbase/pocketbase"
-                        "github.com/pocketbase/pocketbase/core"
+                        "ganigeorgiev.com/pocketbase/pocketbase"
+                        "ganigeorgiev.com/pocketbase/pocketbase/core"
                     )
 
                     func main() {
@@ -697,8 +697,8 @@ export default [
                     import (
                         "log"
 
-                        "github.com/pocketbase/pocketbase"
-                        "github.com/pocketbase/pocketbase/core"
+                        "ganigeorgiev.com/pocketbase/pocketbase"
+                        "ganigeorgiev.com/pocketbase/pocketbase/core"
                     )
 
                     func main() {
@@ -730,9 +730,9 @@ export default [
                         "log"
                         "net/http"
 
-                        "github.com/pocketbase/pocketbase"
-                        "github.com/pocketbase/pocketbase/apis"
-                        "github.com/pocketbase/pocketbase/core"
+                        "ganigeorgiev.com/pocketbase/pocketbase"
+                        "ganigeorgiev.com/pocketbase/pocketbase/apis"
+                        "ganigeorgiev.com/pocketbase/pocketbase/core"
                     )
 
                     func main() {
@@ -776,8 +776,8 @@ export default [
                     import (
                         "log"
 
-                        "github.com/pocketbase/pocketbase"
-                        "github.com/pocketbase/pocketbase/core"
+                        "ganigeorgiev.com/pocketbase/pocketbase"
+                        "ganigeorgiev.com/pocketbase/pocketbase/core"
                     )
 
                     func main() {
@@ -816,8 +816,8 @@ export default [
                     import (
                         "log"
 
-                        "github.com/pocketbase/pocketbase"
-                        "github.com/pocketbase/pocketbase/core"
+                        "ganigeorgiev.com/pocketbase/pocketbase"
+                        "ganigeorgiev.com/pocketbase/pocketbase/core"
                     )
 
                     func main() {
@@ -854,8 +854,8 @@ export default [
                     import (
                         "log"
 
-                        "github.com/pocketbase/pocketbase"
-                        "github.com/pocketbase/pocketbase/core"
+                        "ganigeorgiev.com/pocketbase/pocketbase"
+                        "ganigeorgiev.com/pocketbase/pocketbase/core"
                     )
 
                     func main() {
@@ -894,8 +894,8 @@ export default [
                     import (
                         "log"
 
-                        "github.com/pocketbase/pocketbase"
-                        "github.com/pocketbase/pocketbase/core"
+                        "ganigeorgiev.com/pocketbase/pocketbase"
+                        "ganigeorgiev.com/pocketbase/pocketbase/core"
                     )
 
                     func main() {
@@ -948,8 +948,8 @@ export default [
                     import (
                         "log"
 
-                        "github.com/pocketbase/pocketbase"
-                        "github.com/pocketbase/pocketbase/core"
+                        "ganigeorgiev.com/pocketbase/pocketbase"
+                        "ganigeorgiev.com/pocketbase/pocketbase/core"
                     )
 
                     func main() {
@@ -1001,8 +1001,8 @@ export default [
                     import (
                         "log"
 
-                        "github.com/pocketbase/pocketbase"
-                        "github.com/pocketbase/pocketbase/core"
+                        "ganigeorgiev.com/pocketbase/pocketbase"
+                        "ganigeorgiev.com/pocketbase/pocketbase/core"
                     )
 
                     func main() {
@@ -1056,8 +1056,8 @@ export default [
                     import (
                         "log"
 
-                        "github.com/pocketbase/pocketbase"
-                        "github.com/pocketbase/pocketbase/core"
+                        "ganigeorgiev.com/pocketbase/pocketbase"
+                        "ganigeorgiev.com/pocketbase/pocketbase/core"
                     )
 
                     func main() {
@@ -1111,8 +1111,8 @@ export default [
                     import (
                         "log"
 
-                        "github.com/pocketbase/pocketbase"
-                        "github.com/pocketbase/pocketbase/core"
+                        "ganigeorgiev.com/pocketbase/pocketbase"
+                        "ganigeorgiev.com/pocketbase/pocketbase/core"
                     )
 
                     func main() {
@@ -1167,8 +1167,8 @@ export default [
                     import (
                         "log"
 
-                        "github.com/pocketbase/pocketbase"
-                        "github.com/pocketbase/pocketbase/core"
+                        "ganigeorgiev.com/pocketbase/pocketbase"
+                        "ganigeorgiev.com/pocketbase/pocketbase/core"
                     )
 
                     func main() {
@@ -1224,8 +1224,8 @@ export default [
                     import (
                         "log"
 
-                        "github.com/pocketbase/pocketbase"
-                        "github.com/pocketbase/pocketbase/core"
+                        "ganigeorgiev.com/pocketbase/pocketbase"
+                        "ganigeorgiev.com/pocketbase/pocketbase/core"
                     )
 
                     func main() {
@@ -1284,8 +1284,8 @@ export default [
                     import (
                         "log"
 
-                        "github.com/pocketbase/pocketbase"
-                        "github.com/pocketbase/pocketbase/core"
+                        "ganigeorgiev.com/pocketbase/pocketbase"
+                        "ganigeorgiev.com/pocketbase/pocketbase/core"
                     )
 
                     func main() {
@@ -1328,8 +1328,8 @@ export default [
                     import (
                         "log"
 
-                        "github.com/pocketbase/pocketbase"
-                        "github.com/pocketbase/pocketbase/core"
+                        "ganigeorgiev.com/pocketbase/pocketbase"
+                        "ganigeorgiev.com/pocketbase/pocketbase/core"
                     )
 
                     func main() {
@@ -1370,8 +1370,8 @@ export default [
                     import (
                         "log"
 
-                        "github.com/pocketbase/pocketbase"
-                        "github.com/pocketbase/pocketbase/core"
+                        "ganigeorgiev.com/pocketbase/pocketbase"
+                        "ganigeorgiev.com/pocketbase/pocketbase/core"
                     )
 
                     func main() {
@@ -1450,8 +1450,8 @@ export default [
                     import (
                         "log"
 
-                        "github.com/pocketbase/pocketbase"
-                        "github.com/pocketbase/pocketbase/core"
+                        "ganigeorgiev.com/pocketbase/pocketbase"
+                        "ganigeorgiev.com/pocketbase/pocketbase/core"
                     )
 
                     func main() {
@@ -1858,8 +1858,8 @@ export default [
                     import (
                         "log"
 
-                        "github.com/pocketbase/pocketbase"
-                        "github.com/pocketbase/pocketbase/core"
+                        "ganigeorgiev.com/pocketbase/pocketbase"
+                        "ganigeorgiev.com/pocketbase/pocketbase/core"
                     )
 
                     func main() {
@@ -1929,8 +1929,8 @@ export default [
                     import (
                         "log"
 
-                        "github.com/pocketbase/pocketbase"
-                        "github.com/pocketbase/pocketbase/core"
+                        "ganigeorgiev.com/pocketbase/pocketbase"
+                        "ganigeorgiev.com/pocketbase/pocketbase/core"
                     )
 
                     func main() {
@@ -1996,8 +1996,8 @@ export default [
                     import (
                         "log"
 
-                        "github.com/pocketbase/pocketbase"
-                        "github.com/pocketbase/pocketbase/core"
+                        "ganigeorgiev.com/pocketbase/pocketbase"
+                        "ganigeorgiev.com/pocketbase/pocketbase/core"
                     )
 
                     func main() {
@@ -2066,8 +2066,8 @@ export default [
                     import (
                         "log"
 
-                        "github.com/pocketbase/pocketbase"
-                        "github.com/pocketbase/pocketbase/core"
+                        "ganigeorgiev.com/pocketbase/pocketbase"
+                        "ganigeorgiev.com/pocketbase/pocketbase/core"
                     )
 
                     func main() {
@@ -2136,8 +2136,8 @@ export default [
                     import (
                         "log"
 
-                        "github.com/pocketbase/pocketbase"
-                        "github.com/pocketbase/pocketbase/core"
+                        "ganigeorgiev.com/pocketbase/pocketbase"
+                        "ganigeorgiev.com/pocketbase/pocketbase/core"
                     )
 
                     func main() {
@@ -2216,8 +2216,8 @@ export default [
                     import (
                         "log"
 
-                        "github.com/pocketbase/pocketbase"
-                        "github.com/pocketbase/pocketbase/core"
+                        "ganigeorgiev.com/pocketbase/pocketbase"
+                        "ganigeorgiev.com/pocketbase/pocketbase/core"
                     )
 
                     func main() {
@@ -2292,8 +2292,8 @@ export default [
                     import (
                         "log"
 
-                        "github.com/pocketbase/pocketbase"
-                        "github.com/pocketbase/pocketbase/core"
+                        "ganigeorgiev.com/pocketbase/pocketbase"
+                        "ganigeorgiev.com/pocketbase/pocketbase/core"
                     )
 
                     func main() {
@@ -2370,8 +2370,8 @@ export default [
                     import (
                         "log"
 
-                        "github.com/pocketbase/pocketbase"
-                        "github.com/pocketbase/pocketbase/core"
+                        "ganigeorgiev.com/pocketbase/pocketbase"
+                        "ganigeorgiev.com/pocketbase/pocketbase/core"
                     )
 
                     func main() {
@@ -2461,8 +2461,8 @@ export default [
                     import (
                         "log"
 
-                        "github.com/pocketbase/pocketbase"
-                        "github.com/pocketbase/pocketbase/core"
+                        "ganigeorgiev.com/pocketbase/pocketbase"
+                        "ganigeorgiev.com/pocketbase/pocketbase/core"
                     )
 
                     func main() {
@@ -2543,8 +2543,8 @@ export default [
                     import (
                         "log"
 
-                        "github.com/pocketbase/pocketbase"
-                        "github.com/pocketbase/pocketbase/core"
+                        "ganigeorgiev.com/pocketbase/pocketbase"
+                        "ganigeorgiev.com/pocketbase/pocketbase/core"
                     )
 
                     func main() {
@@ -2615,8 +2615,8 @@ export default [
                     import (
                         "log"
 
-                        "github.com/pocketbase/pocketbase"
-                        "github.com/pocketbase/pocketbase/core"
+                        "ganigeorgiev.com/pocketbase/pocketbase"
+                        "ganigeorgiev.com/pocketbase/pocketbase/core"
                     )
 
                     func main() {
@@ -2687,8 +2687,8 @@ export default [
                     import (
                         "log"
 
-                        "github.com/pocketbase/pocketbase"
-                        "github.com/pocketbase/pocketbase/core"
+                        "ganigeorgiev.com/pocketbase/pocketbase"
+                        "ganigeorgiev.com/pocketbase/pocketbase/core"
                     )
 
                     func main() {
@@ -2759,8 +2759,8 @@ export default [
                     import (
                         "log"
 
-                        "github.com/pocketbase/pocketbase"
-                        "github.com/pocketbase/pocketbase/core"
+                        "ganigeorgiev.com/pocketbase/pocketbase"
+                        "ganigeorgiev.com/pocketbase/pocketbase/core"
                     )
 
                     func main() {
@@ -2833,8 +2833,8 @@ export default [
                     import (
                         "log"
 
-                        "github.com/pocketbase/pocketbase"
-                        "github.com/pocketbase/pocketbase/core"
+                        "ganigeorgiev.com/pocketbase/pocketbase"
+                        "ganigeorgiev.com/pocketbase/pocketbase/core"
                     )
 
                     func main() {
@@ -2909,8 +2909,8 @@ export default [
                     import (
                         "log"
 
-                        "github.com/pocketbase/pocketbase"
-                        "github.com/pocketbase/pocketbase/core"
+                        "ganigeorgiev.com/pocketbase/pocketbase"
+                        "ganigeorgiev.com/pocketbase/pocketbase/core"
                     )
 
                     func main() {
@@ -2985,8 +2985,8 @@ export default [
                     import (
                         "log"
 
-                        "github.com/pocketbase/pocketbase"
-                        "github.com/pocketbase/pocketbase/core"
+                        "ganigeorgiev.com/pocketbase/pocketbase"
+                        "ganigeorgiev.com/pocketbase/pocketbase/core"
                     )
 
                     func main() {
@@ -3057,8 +3057,8 @@ export default [
                     import (
                         "log"
 
-                        "github.com/pocketbase/pocketbase"
-                        "github.com/pocketbase/pocketbase/core"
+                        "ganigeorgiev.com/pocketbase/pocketbase"
+                        "ganigeorgiev.com/pocketbase/pocketbase/core"
                     )
 
                     func main() {
@@ -3119,8 +3119,8 @@ export default [
                     import (
                         "log"
 
-                        "github.com/pocketbase/pocketbase"
-                        "github.com/pocketbase/pocketbase/core"
+                        "ganigeorgiev.com/pocketbase/pocketbase"
+                        "ganigeorgiev.com/pocketbase/pocketbase/core"
                     )
 
                     func main() {
@@ -3170,8 +3170,8 @@ export default [
                     import (
                         "log"
 
-                        "github.com/pocketbase/pocketbase"
-                        "github.com/pocketbase/pocketbase/core"
+                        "ganigeorgiev.com/pocketbase/pocketbase"
+                        "ganigeorgiev.com/pocketbase/pocketbase/core"
                     )
 
                     func main() {
@@ -3229,8 +3229,8 @@ export default [
                     import (
                         "log"
 
-                        "github.com/pocketbase/pocketbase"
-                        "github.com/pocketbase/pocketbase/core"
+                        "ganigeorgiev.com/pocketbase/pocketbase"
+                        "ganigeorgiev.com/pocketbase/pocketbase/core"
                     )
 
                     func main() {
@@ -3289,8 +3289,8 @@ export default [
                     import (
                         "log"
 
-                        "github.com/pocketbase/pocketbase"
-                        "github.com/pocketbase/pocketbase/core"
+                        "ganigeorgiev.com/pocketbase/pocketbase"
+                        "ganigeorgiev.com/pocketbase/pocketbase/core"
                     )
 
                     func main() {
@@ -3331,8 +3331,8 @@ export default [
                     import (
                         "log"
 
-                        "github.com/pocketbase/pocketbase"
-                        "github.com/pocketbase/pocketbase/core"
+                        "ganigeorgiev.com/pocketbase/pocketbase"
+                        "ganigeorgiev.com/pocketbase/pocketbase/core"
                     )
 
                     func main() {
@@ -3374,8 +3374,8 @@ export default [
                     import (
                         "log"
 
-                        "github.com/pocketbase/pocketbase"
-                        "github.com/pocketbase/pocketbase/core"
+                        "ganigeorgiev.com/pocketbase/pocketbase"
+                        "ganigeorgiev.com/pocketbase/pocketbase/core"
                     )
 
                     func main() {
@@ -3417,8 +3417,8 @@ export default [
                     import (
                         "log"
 
-                        "github.com/pocketbase/pocketbase"
-                        "github.com/pocketbase/pocketbase/core"
+                        "ganigeorgiev.com/pocketbase/pocketbase"
+                        "ganigeorgiev.com/pocketbase/pocketbase/core"
                     )
 
                     func main() {
@@ -3460,8 +3460,8 @@ export default [
                     import (
                         "log"
 
-                        "github.com/pocketbase/pocketbase"
-                        "github.com/pocketbase/pocketbase/core"
+                        "ganigeorgiev.com/pocketbase/pocketbase"
+                        "ganigeorgiev.com/pocketbase/pocketbase/core"
                     )
 
                     func main() {
@@ -3504,8 +3504,8 @@ export default [
                     import (
                         "log"
 
-                        "github.com/pocketbase/pocketbase"
-                        "github.com/pocketbase/pocketbase/core"
+                        "ganigeorgiev.com/pocketbase/pocketbase"
+                        "ganigeorgiev.com/pocketbase/pocketbase/core"
                     )
 
                     func main() {
@@ -3552,8 +3552,8 @@ export default [
                     import (
                         "log"
 
-                        "github.com/pocketbase/pocketbase"
-                        "github.com/pocketbase/pocketbase/core"
+                        "ganigeorgiev.com/pocketbase/pocketbase"
+                        "ganigeorgiev.com/pocketbase/pocketbase/core"
                     )
 
                     func main() {
@@ -3596,8 +3596,8 @@ export default [
                     import (
                         "log"
 
-                        "github.com/pocketbase/pocketbase"
-                        "github.com/pocketbase/pocketbase/core"
+                        "ganigeorgiev.com/pocketbase/pocketbase"
+                        "ganigeorgiev.com/pocketbase/pocketbase/core"
                     )
 
                     func main() {

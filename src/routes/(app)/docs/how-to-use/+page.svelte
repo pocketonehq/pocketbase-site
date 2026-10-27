@@ -124,7 +124,7 @@
         <p>
             You can read more about the potential problems in
             <a
-                href="https://github.com/pocketbase/pocketbase/discussions/5313"
+                href="https://ganigeorgiev.com/pocketbase/pocketbase/discussions/5313"
                 target="_blank"
                 rel="noopener noreferrer"
             >

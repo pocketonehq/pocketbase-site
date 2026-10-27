@@ -217,7 +217,7 @@
             ca-certificates
 
         # download and unzip PocketBase
-        ADD https://github.com/pocketbase/pocketbase/releases/download/v\${PB_VERSION}/pocketbase_\${PB_VERSION}_linux_amd64.zip /tmp/pb.zip
+        ADD https://ganigeorgiev.com/pocketbase/pocketbase/releases/download/v\${PB_VERSION}/pocketbase_\${PB_VERSION}_linux_amd64.zip /tmp/pb.zip
         RUN unzip /tmp/pb.zip -d /pb/
 
         # uncomment to copy the local pb_migrations dir into the image
@@ -239,7 +239,7 @@
     <em>
         For a full example you could check the
         <a
-            href="https://github.com/pocketbase/pocketbase/discussions/537"
+            href="https://ganigeorgiev.com/pocketbase/pocketbase/discussions/537"
             target="_blank"
             rel="noopener noreferrer"
         >
@@ -283,7 +283,7 @@
             <em class="txt-sm">
                 (see an example
                 <a
-                    href="https://github.com/pocketbase/pocketbase/discussions/4254#backups"
+                    href="https://ganigeorgiev.com/pocketbase/pocketbase/discussions/4254#backups"
                     target="_blank"
                     rel="noopener noreferrer">backup.sh script</a
                 >

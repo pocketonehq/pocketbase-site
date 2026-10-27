@@ -28,8 +28,8 @@
         package main
 
         import (
-            "github.com/pocketbase/pocketbase/core"
-            "github.com/pocketbase/pocketbase/tools/types"
+            "ganigeorgiev.com/pocketbase/pocketbase/core"
+            "ganigeorgiev.com/pocketbase/pocketbase/tools/types"
         )
 
         // ensures that the Article struct satisfy the core.RecordProxy interface

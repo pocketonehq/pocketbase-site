@@ -173,7 +173,7 @@
         </p>
         <CodeBlock
             content={`
-                // see https://github.com/pocketbase/pocketbase/discussions/3805#discussioncomment-7634791
+                // see https://ganigeorgiev.com/pocketbase/pocketbase/discussions/3805#discussioncomment-7634791
                 @request.auth.id != "" &&
                 @collection.courseRegistrations.user ?= id &&
                 @collection.courseRegistrations:auth.user ?= @request.auth.id &&

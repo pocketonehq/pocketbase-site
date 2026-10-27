@@ -67,7 +67,7 @@
         import (
             "log"
 
-            "github.com/pocketbase/pocketbase"
+            "ganigeorgiev.com/pocketbase/pocketbase"
         )
 
         func main() {

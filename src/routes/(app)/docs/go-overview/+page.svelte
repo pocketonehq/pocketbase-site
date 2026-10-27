@@ -63,9 +63,9 @@
                     "log"
                     "os"
 
-                    "github.com/pocketbase/pocketbase"
-                    "github.com/pocketbase/pocketbase/apis"
-                    "github.com/pocketbase/pocketbase/core"
+                    "ganigeorgiev.com/pocketbase/pocketbase"
+                    "ganigeorgiev.com/pocketbase/pocketbase/apis"
+                    "ganigeorgiev.com/pocketbase/pocketbase/core"
                 )
 
                 func main() {
@@ -162,7 +162,7 @@
 
                     "github.com/mattn/go-sqlite3"
                     "github.com/pocketbase/dbx"
-                    "github.com/pocketbase/pocketbase"
+                    "ganigeorgiev.com/pocketbase/pocketbase"
                 )
 
                 // register a new driver with default PRAGMAs and the same query
@@ -225,7 +225,7 @@
                     "log"
 
                     "github.com/pocketbase/dbx"
-                    "github.com/pocketbase/pocketbase"
+                    "ganigeorgiev.com/pocketbase/pocketbase"
 
                     _ "github.com/ncruces/go-sqlite3/driver"
                 )

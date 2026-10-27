@@ -12,7 +12,7 @@
 <p>
     You could find more information in the
     <a href="{import.meta.env.PB_GODOC_URL}/tests" target="_blank" rel="noreferrer noopener">
-        <code>github.com/pocketbase/pocketbase/tests</code>
+        <code>ganigeorgiev.com/pocketbase/pocketbase/tests</code>
     </a>
     sub package, but here is a simple example.
 </p>
@@ -34,9 +34,9 @@
             "log"
             "net/http"
 
-            "github.com/pocketbase/pocketbase"
-            "github.com/pocketbase/pocketbase/apis"
-            "github.com/pocketbase/pocketbase/core"
+            "ganigeorgiev.com/pocketbase/pocketbase"
+            "ganigeorgiev.com/pocketbase/pocketbase/apis"
+            "ganigeorgiev.com/pocketbase/pocketbase/core"
         )
 
         func bindAppHooks(app core.App) {
@@ -96,8 +96,8 @@
             "net/http"
             "testing"
 
-            "github.com/pocketbase/pocketbase/core"
-            "github.com/pocketbase/pocketbase/tests"
+            "ganigeorgiev.com/pocketbase/pocketbase/core"
+            "ganigeorgiev.com/pocketbase/pocketbase/tests"
         )
 
         const testDataDir = "./test_pb_data"

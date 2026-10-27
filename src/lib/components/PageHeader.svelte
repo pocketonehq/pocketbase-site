@@ -47,9 +47,9 @@
                     class="btn btn-circle btn-secondary"
                     target="_blank"
                     rel="noreferrer noopener"
-                    title="GitHub Repo"
+                    title="Git Repository"
                 >
-                    <i class="ri-github-line" />
+                    <i class="ri-git-pull-request-line" />
                 </a>
                 <a href="/docs" class="btn btn-outline" data-sveltekit-preload-data>
                     <span class="txt">Documentation</span>

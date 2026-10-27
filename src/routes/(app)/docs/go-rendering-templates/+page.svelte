@@ -16,14 +16,14 @@
     To make it slightly easier to load template files concurrently and on the fly, PocketBase also provides a
     thin wrapper around the standard library in the
     <a href="{import.meta.env.PB_GODOC_URL}/tools/template" target="_blank" rel="noopener noreferrer">
-        <code>github.com/pocketbase/pocketbase/tools/template</code>
+        <code>ganigeorgiev.com/pocketbase/pocketbase/tools/template</code>
     </a>
     utility package.
 </p>
 <CodeBlock
     language="go"
     content={`
-        import "github.com/pocketbase/pocketbase/tools/template"
+        import "ganigeorgiev.com/pocketbase/pocketbase/tools/template"
 
         data := map[string]any{"name": "John"}
 
@@ -148,9 +148,9 @@
             "log"
             "net/http"
 
-            "github.com/pocketbase/pocketbase"
-            "github.com/pocketbase/pocketbase/core"
-            "github.com/pocketbase/pocketbase/tools/template"
+            "ganigeorgiev.com/pocketbase/pocketbase"
+            "ganigeorgiev.com/pocketbase/pocketbase/core"
+            "ganigeorgiev.com/pocketbase/pocketbase/tools/template"
         )
 
         func main() {

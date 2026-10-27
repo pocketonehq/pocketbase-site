@@ -60,7 +60,7 @@
         Ensure that you are already using PocketBase v0.22.x (you can find the version number in the
         bottom-right corner in the UI). If you are using an older version, please upgrade first to
         <a
-            href="https://github.com/pocketbase/pocketbase/releases/tag/v0.22.21"
+            href="https://ganigeorgiev.com/pocketbase/pocketbase/releases/tag/v0.22.21"
             target="_blank"
             rel="noopener noreferrer"
         >
@@ -585,7 +585,7 @@
         <p>
             For all changes please refer to the
             <a
-                href="https://github.com/pocketbase/pocketbase/blob/master/core/record_model.go"
+                href="https://ganigeorgiev.com/pocketbase/pocketbase/blob/master/core/record_model.go"
                 target="_blank"
                 rel="noopener noreferrer"
             >
@@ -723,7 +723,7 @@
         <p>
             For all changes please refer to the
             <a
-                href="https://github.com/pocketbase/pocketbase/blob/master/core/collection_model.go#L308"
+                href="https://ganigeorgiev.com/pocketbase/pocketbase/blob/master/core/collection_model.go#L308"
                 target="_blank"
                 rel="noopener noreferrer"
             >
@@ -1569,7 +1569,7 @@
         <p>
             <code>ApiScenario.ExpectedEvents</code> is now optional and performs partial match (see
             <a
-                href="https://github.com/pocketbase/pocketbase/issues/5333#issuecomment-2335099405"
+                href="https://ganigeorgiev.com/pocketbase/pocketbase/issues/5333#issuecomment-2335099405"
                 target="_blank"
                 rel="noopener noreferrer"
             >

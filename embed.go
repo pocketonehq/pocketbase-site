@@ -3,7 +3,7 @@ package landing
 import (
 	"embed"
 
-	"github.com/pocketbase/pocketbase/apis"
+	"ganigeorgiev.com/pocketbase/pocketbase/apis"
 )
 
 //go:embed all:build

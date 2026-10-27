@@ -185,7 +185,7 @@
                 suggestions mentioned in
                 <a
                     class="txt-bold"
-                    href="https://github.com/pocketbase/pocketbase/discussions/6287"
+                    href="https://ganigeorgiev.com/pocketbase/pocketbase/discussions/6287"
                     target="_blank"
                     rel="noopener noreferrer">discussions#6287</a
                 >.
