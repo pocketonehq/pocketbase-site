@@ -16,7 +16,7 @@
                         PocketBase was created to assist building self-contained applications that can run on
                         a single server without requiring to install anything in addition (<em
                             >see <a
-                                href="https://github.com/presentator/presentator/issues/183"
+                                href="https://ganigeorgiev.com/presentator/discussions/183"
                                 target="_blank"
                                 rel="noreferrer noopener"
                             >
@@ -185,7 +185,7 @@
                 suggestions mentioned in
                 <a
                     class="txt-bold"
-                    href="https://ganigeorgiev.com/pocketbase/pocketbase/discussions/6287"
+                    href="https://ganigeorgiev.com/pocketbase/discussions/6287"
                     target="_blank"
                     rel="noopener noreferrer">discussions#6287</a
                 >.

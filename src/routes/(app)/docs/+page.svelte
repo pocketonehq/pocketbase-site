@@ -164,8 +164,8 @@
 
 <p class="txt-sm txt-hint">
     See the
-    <a href={import.meta.env.PB_GITHUB_RELEASES_URL} target="_blank" rel="noreferrer noopener">
-        GitHub Releases page
+    <a href={import.meta.env.PB_RELEASES_URL} target="_blank" rel="noreferrer noopener">
+        Releases page
     </a>
     for other platforms and more details.
 </p>
