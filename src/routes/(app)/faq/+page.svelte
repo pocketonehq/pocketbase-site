@@ -206,10 +206,7 @@
             <h5>9. Where can I find help for my PocketBase application?</h5>
             <p>
                 You could always look for help in our public
-                <a href={import.meta.env.PB_DISCUSSIONS_URL} target="_blank" rel="noreferrer noopener"
-                    >Discussions board</a
-                >,
-                <a href={import.meta.env.PB_REPO_URL}>open an issue</a>
+                <a href={import.meta.env.PB_DISCUSSIONS_URL} target="_blank" rel="noreferrer noopener">Discussions board</a>
                 or contact <em>support at pocketbase.io</em>.
             </p>
         </div>

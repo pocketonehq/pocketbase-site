@@ -45,7 +45,7 @@
             <small class="txt-hint txt-sm">
                 As a reference, you can also explore the prebuilt executable
                 <a
-                    href="{import.meta.env.PB_REPO_URL}/blob/master/examples/base/main.go"
+                    href="{import.meta.env.PB_REPO_URL}/files/examples/base/main.go"
                     target="_blank"
                     rel="noopener noreferrer"
                 >

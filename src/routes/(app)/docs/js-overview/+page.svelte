@@ -249,7 +249,7 @@
     The prebuilt executable comes with a <strong>prewarmed pool of 15 JS runtimes</strong>, which helps
     maintaining the handlers execution times on par with the Go equivalent code (see
     <a
-        href="https://github.com/pocketbase/benchmarks/blob/master/results/hetzner_cax11.md#go-vs-js-route-execution"
+        href="https://github.com/pocketbase/benchmarks/files/results/hetzner_cax11.md#go-vs-js-route-execution"
         target="blank"
         rel="noopener noreferrer">benchmarks</a
     >). You can adjust the pool size manually with the <code>--hooksPool=50</code> flag (<em

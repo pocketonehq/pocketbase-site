@@ -109,11 +109,11 @@
         DeleteRule *string
 
         // "view" type specific options
-        // (see ` + import.meta.env.PB_REPO_URL + `/blob/master/core/collection_model_view_options.go)
+        // (see ` + import.meta.env.PB_REPO_URL + `/files/core/collection_model_view_options.go)
         ViewQuery string
 
         // "auth" type specific options
-        // (see ` + import.meta.env.PB_REPO_URL + `/blob/master/core/collection_model_auth_options.go)
+        // (see ` + import.meta.env.PB_REPO_URL + `/files/core/collection_model_auth_options.go)
         AuthRule                   *string
         ManageRule                 *string
         AuthAlert                  core.AuthAlertConfig

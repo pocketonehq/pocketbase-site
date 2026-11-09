@@ -27,7 +27,7 @@
             compatibility is not guaranteed before reaching v1.0.0. PocketBase is NOT recommended for
             production critical applications yet, unless you are fine with reading the
             <a
-                href="{import.meta.env.PB_REPO_URL}/blob/master/CHANGELOG.md"
+                href="{import.meta.env.PB_REPO_URL}/files/CHANGELOG.md"
                 class="txt-bold"
                 target="_blank"
                 rel="noopener noreferrer"

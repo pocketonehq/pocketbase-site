@@ -388,7 +388,7 @@
     <em>
         (see
         <a
-            href="https://github.com/pocketbase/benchmarks/blob/master/results/hetzner_cax11.md#user-auth-refresh"
+            href="https://github.com/pocketbase/benchmarks/files/results/hetzner_cax11.md#user-auth-refresh"
             target="_blank"
             rel="noopener noreferrer"
         >
