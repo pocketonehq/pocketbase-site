@@ -739,6 +739,30 @@
         </em>
     </li>
     <li>
+        <strong>Reject unknown Authorization header values</strong>
+        <small class="txt-hint">
+            <a
+                href="{import.meta.env.PB_GODOC_URL}/apis#pkg-constants"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                <code>apis.DefaultRejectUnknownTokenMiddlewareId</code>
+            </a>
+            <a
+                href="{import.meta.env.PB_GODOC_URL}/apis#pkg-constants"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                <code>apis.DefaultRejectUnknownTokenMiddlewarePriority</code>
+            </a>
+        </small>
+        <br />
+        <em>
+            Directly rejects unknown, invalid or expired <code>Authorization</code> header values with 401 response.
+            It executes as latest as possible to allow custom token handling and only if <code>e.Auth</code> is not already loaded.
+        </em>
+    </li>
+    <li>
         <strong>Superuser IPs whitelist check</strong>
         <small class="txt-hint">
             <a

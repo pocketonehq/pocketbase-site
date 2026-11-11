@@ -369,8 +369,10 @@
 
 <HeadingLink title="Auth token verification" />
 <p>
-    PocketBase doesn't have a dedicated token verification endpoint, but if you want to verify an existing
-    auth token from a 3rd party app you can send an
+    PocketBase doesn't have a dedicated token verification endpoint because any request with invalid/expired <code>Authorization:token</code> header will get 401 error response by default.
+</p>
+<p>
+    A common pattern to verify an app user and existing auth token from a 3rd party app is to send an
     <a href="/docs/api-records/#auth-refresh">Auth refresh</a>
     call, aka. <code>pb.collection("users").authRefresh()</code>.
 </p>

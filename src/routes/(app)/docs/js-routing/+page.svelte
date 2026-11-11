@@ -446,6 +446,15 @@
         </em>
     </li>
     <li>
+        <strong>Reject unknown Authorization header values</strong>
+        <small class="txt-hint">(id: pbRejectUnknownToken, priority: 9999)</small>
+        <br />
+        <em>
+            Directly rejects unknown, invalid or expired <code>Authorization</code> header values with 401 response.
+            It executes as latest as possible to allow custom token handling and only if <code>e.auth</code> is not already loaded.
+        </em>
+    </li>
+    <li>
         <strong>Superuser IPs whitelist check</strong>
         <small class="txt-hint">(id: pbSuperuserIPsWhitelist, priority: -1015)</small>
         <br />
