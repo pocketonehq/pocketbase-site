@@ -173,7 +173,7 @@
         </p>
         <CodeBlock
             content={`
-                // see https://ganigeorgiev.com/pocketbase/pocketbase/discussions/3805#discussioncomment-7634791
+                // see https://ganigeorgiev.com/pocketbase/discussions/3805#comment-gvaf1dd7kg27jls
                 @request.auth.id != "" &&
                 @collection.courseRegistrations.user ?= id &&
                 @collection.courseRegistrations:auth.user ?= @request.auth.id &&

@@ -239,7 +239,7 @@
     <em>
         For a full example you could check the
         <a
-            href="https://ganigeorgiev.com/pocketbase/pocketbase/discussions/537"
+            href="https://ganigeorgiev.com/pocketbase/discussions/537"
             target="_blank"
             rel="noopener noreferrer"
         >
@@ -283,7 +283,7 @@
             <em class="txt-sm">
                 (see an example
                 <a
-                    href="https://ganigeorgiev.com/pocketbase/pocketbase/discussions/4254#backups"
+                    href="https://ganigeorgiev.com/pocketbase/discussions/4254#backups"
                     target="_blank"
                     rel="noopener noreferrer">backup.sh script</a
                 >
