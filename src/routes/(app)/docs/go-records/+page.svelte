@@ -640,3 +640,27 @@
         record, err := app.FindAuthRecordByToken("YOUR_TOKEN", core.TokenTypeAuth)
     `}
 />
+
+<HeadingLink title="Set max execution timeout" />
+<p>
+    By default all record queries have a default max timeout of ~30s
+    <span class="txt-sm">(can be adjusted with the <code>--queryTimeout</code> flag when using the prebuilt executable or with the <code>BaseAppConfig.QueryTimeout</code> option)</span>
+    and it should be fine for the majority of the queries.
+</p>
+<p>But there could be some rare cases where you may want an individual query to run longer (e.g. complex report) or the opposite - have a query in a hot path that you may want to restrict to something smaller like max 2s to minimize resources exhaustion.</p>
+<p>
+    To do that you can use <code>app.WithContext(ctx)</code> <span class="txt-sm">(use <code>app.Context()</code> to retrieve the current app context)</span>:
+</p>
+<CodeBlock
+    language="go"
+    content={`
+        ctx, cancel := context.WithTimeout(app.Context(), 2*time.Second)
+        defer cancel()
+
+        ctxApp := app.WithContext(ctx)
+
+        // all ctxApp db and filesystem operations will be bound by default to the above context
+        record, err := ctxApp.FindRecordById("articles", "RECORD_ID")
+        totalPending, err := ctxApp.CountRecords("articles", dbx.HashExp{"status": "pending"})
+    `}
+/>

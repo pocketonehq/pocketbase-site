@@ -546,3 +546,33 @@
         let record = $app.findAuthRecordByToken("YOUR_TOKEN", "auth")
     `}
 />
+
+<HeadingLink title="Set max execution timeout" />
+<p>
+    By default all record queries have a default max timeout of ~30s
+    <span class="txt-sm">(can be adjusted with the <code>--queryTimeout</code> flag)</span>
+    and it should be fine for the majority of the queries.
+</p>
+<p>But there could be some rare cases where you may want an individual query to run longer (e.g. complex report) or the opposite - have a query in a hot path that you may want to restrict to something smaller like max 2s to minimize resources exhaustion.</p>
+<p>
+    To do that you can use <code>$app.withContext(ctx)</code> <span class="txt-sm">(use <code>$app.context()</code> to retrieve the current app context)</span>:
+</p>
+<CodeBlock
+    language="js"
+    content={`
+        // optionally you can also assign a parent context as second argument
+        const ctx = new TimeoutContext(2) // in seconds
+
+        try {
+          const ctxApp = $app.withContext(ctx)
+
+          // all ctxApp db and filesystem operations will be bound by default to the above context
+          const record = ctxApp.findRecordById("articles", "RECORD_ID")
+          const totalPending = ctxApp.countRecords("articles", $dbx.hashExp({"status": "pending"}))
+        } catch (err) {
+          // error handling...
+        } finally {
+          ctx.cancel()
+        }
+    `}
+/>
